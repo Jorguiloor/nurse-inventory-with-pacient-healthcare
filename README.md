@@ -1,6 +1,6 @@
 # MediCheck
 
-Sistema de Gestión de Inventario de Suministros Médicos y Enfermería.
+Sistema de Gestión de Inventario de Suministros Médicos y Enfermería. LOCAL PALCARE PACIENTE INDIVIDUAL
 
 Desarrollado con Next.js (App Router) + TypeScript + Prisma + PostgreSQL. Toda la lógica de negocio reside en una API REST bajo `src/app/api`, y las pantallas bajo `src/app/(app)` actúan como un cliente en TSX con soporte sin conexión (PWA + IndexedDB). Las existencias nunca se almacenan como un número fijo: cada cambio es una fila de movimiento y los saldos son siempre la suma de las filas.
 

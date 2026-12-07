@@ -82,7 +82,7 @@ export default function SettingsPage() {
             <Image src="/logo.png" alt="Logo MediCheck" width={56} height={56} className="size-full object-contain" />
           </span>
           <div>
-            <h3 className="font-semibold text-fg">MediCheck v0.1.0</h3>
+            <h3 className="font-semibold text-fg">MediCheck v1.0.1</h3>
             <p className="text-xs text-muted">Sistema de Gestión de Inventario Médico y Enfermería</p>
           </div>
         </div>
